@@ -1,5 +1,7 @@
+# Day 001 – Automation (Playwright Python)
+
 ## 1) Ôn 30’ (bắt buộc)
-- Snippet hôm nay: Operators + boolean rules (username/password/status/cart)
+- Snippet hôm nay: Operators (arithmetic/comparison/logical)
 - Kết quả:
   - [x] Viết xong
   - [x] Chạy pass (baseline + 4 run isolate)
@@ -22,5 +24,4 @@
 - Fix: dùng `status_code == 200`, thống nhất tên biến snake_case
 
 ## 5) Output (bắt buộc)
-- Commit link: <dán link sau khi push>
-
+- Commit/PR link: https://github.com/tmhang/playwright-python-zero-to-hero/pull/4
