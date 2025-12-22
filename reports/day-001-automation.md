@@ -24,4 +24,6 @@
 - Fix: dùng `status_code == 200`, thống nhất tên biến snake_case
 
 ## 5) Output (bắt buộc)
-- Commit/PR link: https://github.com/tmhang/playwright-python-zero-to-hero/pull/4
+- Commit/PR link:
+PR #4 (code) : https://github.com/tmhang/playwright-python-zero-to-hero/pull/4
+ PR #5 (clean report): https://github.com/tmhang/playwright-python-zero-to-hero/pull/5
